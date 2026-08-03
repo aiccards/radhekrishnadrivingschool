@@ -61,12 +61,12 @@
         <h2>Instructors</h2>
         <div class="instructor-list">
           <div class="instructor">
-            <img src="https://via.placeholder.com/150" alt="Instructor">
+            <img src="/assets/instructor1.jpg" alt="Instructor Shyam">
             <h4>Shyam</h4>
             <p>Senior driving instructor with 10+ years experience.</p>
           </div>
           <div class="instructor">
-            <img src="https://via.placeholder.com/150" alt="Instructor">
+            <img src="/assets/instructor2.jpg" alt="Instructor Ravi">
             <h4>Ravi</h4>
             <p>Patient and professional instructor specializing in test preparation.</p>
           </div>
@@ -81,12 +81,13 @@
           <div class="contact-info">
             <p><strong>Address:</strong> See Google Maps link below</p>
             <p><strong>Phone:</strong> +91 00000 00000</p>
-            <p><strong>Email:</strong> info@radhekrishnadrivingschool.example</p>
+            <p><strong>Email:</strong> <a href="mailto:radhekrishnamds@gmail.com">radhekrishnamds@gmail.com</a></p>
             <p><a href="https://maps.app.goo.gl/8e5sEkZbHLeMHBCP6" target="_blank" rel="noopener">Open location in Google Maps</a></p>
           </div>
 
           <div class="contact-form-wrap">
-            <form class="contact-form" method="POST" action="https://formspree.io/f/your-form-id">
+            <!-- Using mailto fallback so messages go to your email directly. Note: client mail apps must be configured for mailto forms to work. -->
+            <form class="contact-form" method="POST" action="mailto:radhekrishnamds@gmail.com" enctype="text/plain">
               <label for="name">Name</label>
               <input id="name" name="name" required>
 

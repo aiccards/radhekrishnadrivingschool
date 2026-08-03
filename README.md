@@ -12,18 +12,26 @@ How to publish with GitHub Pages
 2. Select the branch `main` and the folder `/ (root)` then Save.
 3. After a minute, your site will be available at `https://aiccards.github.io/radhekrishnadrivingschool/`.
 
-Customize
-- Replace the placeholder phone/email in the Contact section with real contact details.
-- Replace `https://formspree.io/f/your-form-id` in the contact form action with your Formspree form ID or another form provider.
-- Update images in `assets/` or replace the instructor placeholders.
+Images
+- I will add images into `assets/` once you upload them here or give me permission to fetch them from your live site.
+- Expected filenames (place images in `assets/` with these names to match the HTML):
+  - `assets/hero.jpg` (site hero/banner)
+  - `assets/instructor1.jpg`
+  - `assets/instructor2.jpg`
+  - `assets/gallery1.jpg` (optional)
 
-Notes about Google Maps
-- The contact section includes a link to the maps URL you provided: https://maps.app.goo.gl/8e5sEkZbHLeMHBCP6
-- If you prefer an embedded map, replace the iframe `src` in `index.html` with a proper Google Maps embed URL.
+How you can provide images
+- Option 1 (recommended): Upload the image files here in chat (attach them) and I will add them to the repo and push a commit.
+- Option 2: Tell me to fetch them from `https://www.radhekrishnadrivingschool.com/` — confirm you own the images and allow me to download them.
+- Option 3: Upload a ZIP of images to any file-sharing service and paste the link here.
 
-License & copyright
-- This site was recreated from a public reference. Verify any images you copy are allowed for reuse; replace copyrighted images with licensed or original assets if necessary.
+Contact form
+- I replaced the Formspree placeholder with a mailto form that sends messages to `radhekrishnamds@gmail.com`.
+- Note: mailto forms rely on the visitor's email client. If you want a more reliable server-side delivery, consider Formspree, Netlify Forms, or a backend.
 
-If you'd like, I can:
-- Add more pages or content from the reference site.
-- Wire up Formspree (I will need your Formspree ID) or configure the repo for a custom domain.
+Next steps I can take for you
+- (A) If you upload the images now, I will add them to `assets/` and push an update.
+- (B) If you prefer I fetch them from your live site, confirm and I will download and add them.
+- (C) I can convert the mailto form into a Formspree form if you later provide a Formspree ID.
+
+Tell me which of (A)/(B)/(C) you'd like to proceed with now and I'll act.
